@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { BookMarked, Menu, User, X } from 'lucide-react';
+import { Menu, User, X } from 'lucide-react';
 import { AppView } from '../types/library';
 import { useLibrary } from '../context/LibraryContext';
 
@@ -42,9 +42,11 @@ export const Navbar: React.FC<NavbarProps> = ({
           onClick={() => handleLinkClick(() => onNavigateHome())}
           className="inline-flex items-center gap-2.5 text-left whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#96495D] rounded-md py-1"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#F4B6C2]/45 text-[#39343A]">
-            <BookMarked className="h-4 w-4" aria-hidden="true" />
-          </span>
+          <img
+            src="/assets/aistudio/WhatsApp_Image_2026-12-09_at_12.16.56__2__d3a74c33.jpeg"
+            alt="Logo Pustaka Nirmala"
+            className="h-10 w-10 shrink-0 object-contain mix-blend-multiply"
+          />
           <span className="font-editorial text-xl font-semibold tracking-tight text-[#39343A]">
             Pustaka Nirmala
           </span>

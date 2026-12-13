@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { AlertCircle, BookMarked, Check, X } from 'lucide-react';
+import { AlertCircle, Check, X } from 'lucide-react';
 import { LIBRARY_CATEGORIES } from '../data/books';
 import { CategoryName, UserProfile } from '../types/library';
 import { useLibrary } from '../context/LibraryContext';
@@ -103,10 +103,12 @@ export const AuthModal: React.FC<AuthModalProps> = ({
           <X className="h-4 w-4" aria-hidden="true" />
         </button>
 
-        <div className="flex items-center gap-2.5">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#F4B6C2]/50 text-[#39343A]">
-            <BookMarked className="h-4 w-4" aria-hidden="true" />
-          </span>
+        <div className="flex items-center gap-3 pr-10">
+          <img
+            src="/assets/aistudio/WhatsApp_Image_2026-12-09_at_12.16.56__2__d3a74c33.jpeg"
+            alt="Logo Pustaka Nirmala"
+            className="h-12 w-12 shrink-0 object-contain mix-blend-multiply"
+          />
           <div>
             <h2
               id="auth-modal-title"

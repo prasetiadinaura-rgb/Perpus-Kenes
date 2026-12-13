@@ -423,6 +423,11 @@ export const HomePage: React.FC<HomePageProps> = ({
         <div className="rounded-3xl border border-[#39343A]/[0.08] bg-[#FDF2F4] p-8 sm:p-12">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7">
+              <img
+                src="/assets/aistudio/WhatsApp_Image_2026-12-09_at_12.28.58__1__6188faf4.jpeg"
+                alt="Pustaka Nirmala Perpustakaan Digital"
+                className="mb-5 h-14 w-auto object-contain mix-blend-multiply sm:h-16"
+              />
               <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#96495D]">
                 Tentang Pustaka Nirmala
               </p>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { BookMarked, Mail, MapPin, Phone } from 'lucide-react';
+import { Mail, MapPin, Phone } from 'lucide-react';
 import { CategoryName } from '../types/library';
 
 interface FooterProps {
@@ -18,14 +18,17 @@ export const Footer: React.FC<FooterProps> = ({
       <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           <div className="md:col-span-5">
-            <div className="inline-flex items-center gap-2.5">
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#F4B6C2]/60 text-[#39343A]">
-                <BookMarked className="h-4 w-4" aria-hidden="true" />
-              </span>
-              <span className="font-editorial text-xl font-semibold text-[#39343A]">
-                Pustaka Nirmala
-              </span>
-            </div>
+            <button
+              type="button"
+              onClick={() => onNavigateHome()}
+              className="inline-flex items-center text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#96495D] rounded-lg"
+            >
+              <img
+                src="/assets/aistudio/WhatsApp_Image_2026-12-09_at_12.28.58__1__6188faf4.jpeg"
+                alt="Pustaka Nirmala Perpustakaan Digital"
+                className="h-16 w-auto max-w-[260px] object-contain mix-blend-multiply"
+              />
+            </button>
             <p className="mt-4 max-w-md text-sm leading-relaxed text-[#6E656F]">
               Ruang baca digital yang dirancang untuk mendukung proses riset, perkuliahan,
               dan kebiasaan membaca harian mahasiswa, pelajar, serta masyarakat luas dengan
